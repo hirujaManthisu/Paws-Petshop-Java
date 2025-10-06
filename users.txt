@@ -1,0 +1,11 @@
+a,a,manager@gmail.com,kurunagala,manager
+b,b,cashier
+ASD,123,cashier
+l,l,cashier
+yashu,123,cashier
+Sanjana Thisandu,1,cashier
+
+adeesha,123,adeesha@gmail.com,pilessa,cashier
+jhon,123,jhon@gmail.com,pilessa,cashier
+z,z,zz,zzz,cashier
+Hiruja,1,hiruja@gmail.com,daisymount,cashier
